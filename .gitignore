@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+streamlit_server.log
+streamlit_server.err
+Driver_Log.xlsx
+.DS_Store
+.env
+
+# Local-only files from the laptop test version.
+streamlit_driver_app.py
+requirements_streamlit_driver.txt
+run_app.bat
+supabase_setup.sql
